@@ -1,0 +1,6 @@
+{
+  "name": "Sonora Studio — Text-to-Speech Application",
+  "description": "Full-stack React and Express Text-to-Speech studio converting written text across multiple languages and voices into natural-sounding audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
